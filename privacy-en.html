@@ -25,7 +25,7 @@ th { background:var(--soft); font-weight:600; }
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="date">Established: October 9, 2026 / Last updated: December 6, 2026</p>
+<p class="date">Established: October 9, 2026 / Last updated: December 7, 2026</p>
 <p class="note">This is an English translation provided for your convenience. The <a href="privacy.html">Japanese version</a> is the official version. If the two differ, the Japanese version prevails.</p>
 
 <p>YUTAKANO ("we", "us" or "the Operator") has set out this Privacy Policy ("this Policy") to explain how user information is handled in "Calfect" ("the App"), an app for smartphones and tablets.</p>
@@ -51,8 +51,16 @@ th { background:var(--soft); font-weight:600; }
   <li>When you are outside Japan, the App stores on your device a point rounded to one decimal place (about 10 km) and its place name (for example, "Seattle, Washington"), and sends only the rounded point to the forecast provider (see "Weather forecasts" in Section 2). Your exact latitude and longitude before rounding are never stored or sent.</li>
   <li>To find the prefecture or place name for your location, the App uses the address lookup built into your device's operating system (provided by Apple on iPhone and iPad, and by Google on Android). These lookups are handled under each company's privacy policy.</li>
 </ul>
-<p>While this feature is off, the App does not get your location.</p>
+<p>While this feature is off, the App does not get your location for the weather. How location is used for travel time estimates is described under "Travel time estimates" below.</p>
 <p>Instead of using your location, you can also search for a place by name (a city outside Japan or a town in Japan). In that case, the name you enter is passed to your operating system's place search (Apple or Google, as above), and the name of the place you choose and its latitude and longitude rounded to two decimal places (about 1 km) are stored on your device. This is a place you chose by name, not your location.</p>
+
+<h3>Travel time estimates (optional)</h3>
+<p>While "Travel time between events (estimate)" is on in Settings, the App passes the address (location) text of your events to your operating system's place search (provided by Apple on iPhone and iPad, and by Google on Android) to turn it into latitude and longitude, and calculates estimated travel times between events, or from where you are, on your device. Looked-up addresses and their latitude and longitude are stored only on your device (up to 300) so the same address is not looked up again. They are never sent to the operator.</p>
+<ul>
+  <li>To show an estimate from where you are on the event screen, the App gets your device's location while you use the App, with your permission. This location is used only for the estimate and is neither stored nor sent.</li>
+  <li>If you turn on "Time-to-leave alerts", the App stores your location when you open the App, rounded to two decimal places (about 1 km), on your device for 12 hours to decide when to alert you. It is never sent to the operator or any other company.</li>
+  <li>When you tap "Directions in Maps" or an alert, the address is passed to a maps app (Google Maps or your device's maps app) to open directions. That app handles it under its own privacy policy.</li>
+</ul>
 
 <h3>Contacts (optional)</h3>
 <p>Only if you turn on "Show birthdays from contacts" in Settings, and with your permission, the App reads just the names and birthdays from your device's contacts (address book) and shows them on the calendar as "🎂 Name". Contact information is never stored or sent; it is read on your device each time it is shown. Phone numbers, email addresses, postal addresses and other details are not read. While this feature is off, the App does not read your contacts.</p>
@@ -129,6 +137,7 @@ th { background:var(--soft); font-weight:600; }
   <tr><td>MET Norway (Norwegian Meteorological Institute; when weather outside Japan is shown on Android)</td><td>Latitude and longitude of a point rounded to about 10 km (about 1 km for a place chosen by name), the App's name and the Operator's website URL, IP address</td><td>Showing forecasts outside Japan</td><td><a href="https://api.met.no/doc/TermsOfService" rel="noopener">MET Norway Terms of Service</a></td></tr>
   <tr><td>Geospatial Information Authority of Japan (when you open the rain radar)</td><td>Map area shown, IP address</td><td>Showing the rain radar map</td><td><a href="https://maps.gsi.go.jp/development/ichiran.html" rel="noopener">About GSI tiles (Japanese)</a></td></tr>
   <tr><td>Apple Inc. / Google LLC (when "Use your location for weather" is on, or when you search for a city)</td><td>Your device's approximate location (through the OS address lookup); the city name you entered when you search for a city</td><td>Finding the prefecture or place name for your location to choose the forecast place; searching for cities</td><td><a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a><br><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></td></tr>
+  <tr><td>Apple Inc. / Google LLC (when travel time estimates are on)</td><td>The address (location) text of your events</td><td>Turning addresses into latitude and longitude to estimate travel times</td><td><a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a><br><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></td></tr>
   <tr><td>Publishers of URLs you added (when you add a calendar by URL)</td><td>Request to get the calendar, IP address</td><td>Showing the calendars you added</td><td>Depends on each publisher's rules</td></tr>
 </table>
 </div>
