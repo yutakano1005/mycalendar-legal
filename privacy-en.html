@@ -25,13 +25,13 @@ th { background:var(--soft); font-weight:600; }
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="date">Established: October 9, 2026 / Last updated: December 30, 2026</p>
+<p class="date">Established: October 9, 2026 / Last updated: January 1, 2027</p>
 <p class="note">This is an English translation provided for your convenience. The <a href="privacy.html">Japanese version</a> is the official version. If the two differ, the Japanese version prevails.</p>
 
 <p>YUTAKANO ("we", "us" or "the Operator") has set out this Privacy Policy ("this Policy") to explain how user information is handled in "Calfect" ("the App"), an app for smartphones and tablets.</p>
 
 <div class="lead">
-<p style="margin:0"><strong>Summary</strong>: The App has no sign-up, and we do not run servers to collect your information. Your events, photos, location and settings are handled only on your device. Information leaves your device only in the situations described in this Policy, such as showing ads, checking your paid plan, checking for app updates, getting weather forecasts, loading calendars from URLs you added, and sending feedback from the Suggestion box.</p>
+<p style="margin:0"><strong>Summary</strong>: The App has no sign-up, and your events, photos, location and settings are handled only on your device. The one exception is "Shared calendars": if you use them, only the events in those calendars are encrypted on your device and then kept on our server. We do not have the key and cannot read them. Information leaves your device only in the situations described in this Policy, such as showing ads, checking your paid plan, checking for app updates, getting weather forecasts, loading calendars from URLs you added, and sending feedback from the Suggestion box.</p>
 </div>
 
 <h2>1. Information handled only on your device</h2>
@@ -107,6 +107,15 @@ th { background:var(--soft); font-weight:600; }
 <h3>Map apps</h3>
 <p>When you tap the Map button on an event, the address or place entered in the event is passed to the map app you chose (Google Maps or your device's built-in map app). The information is handled under that map app provider's privacy policy.</p>
 
+<h3>Shared calendars (optional)</h3>
+<p>Only if you create a shared calendar or join one by invitation, we keep that calendar's information on our server in Osaka, Japan (using a cloud service of Oracle Corporation) and deliver it to the devices of the people in the calendar. Events that are not in a shared calendar are never sent.</p>
+<ul>
+  <li><strong>Kept in encrypted form</strong>: the calendar's name, emoji and color, the names members enter, and event details (title, date and time, location, notes, color, alerts and repeats). These are encrypted on your device before they are sent. The key exists only in the invite link and on members' devices and is never sent to our server, so we cannot read the contents.</li>
+  <li><strong>Not encrypted</strong>: random ID strings for calendars, members and events, each member's role (creator, can edit, view only), the number and size of events, update times, and when invitations expire.</li>
+  <li><strong>IP address</strong>: reaches our server with each request. It is used only temporarily to prevent too many requests in a short time and is not written to files.</li>
+</ul>
+<p>Anyone who receives an invite link or QR code can join and see the events until it expires (7 days). Please keep it away from people you do not know. Copies of the events are stored on members' devices. Photos attached to events are not sent.</p>
+
 <h3>Suggestion box</h3>
 <p>Only when you tap Send in the Suggestion box in Settings, the type you chose, the text you entered and your device type and OS version (for example, "ios 26.0"), the App version and a receipt number are sent to us through Google Forms, a service of Google LLC. The receipt number is a random string, newly created each time you send a message, that lets us deliver a reply. Information that identifies you, such as your name or email address, is not sent automatically. Please do not include personal information such as your name or contact details in your feedback.</p>
 <p>If we reply, we place the reply, encrypted using the receipt number, on our public website (GitHub Pages). Only the App on the device that holds the receipt number can read and show it. For 180 days after you send a message, the App on that device contacts this website to check for a reply (your IP address is sent to GitHub, Inc., which hosts the site). Your messages, receipt numbers and replies are stored on your device, and you can delete them at any time on the Suggestion box screen.</p>
@@ -135,6 +144,7 @@ th { background:var(--soft); font-weight:600; }
   <tr><td>i-mobile Co., Ltd. (i-mobile)</td><td>Advertising identifier, IP address, device information, history of ads shown and tapped</td><td>Delivering ads, measuring performance, preventing fraud (via AdMob mediation)</td><td><a href="https://www.i-mobile.co.jp/privacy.html" rel="noopener">i-mobile Privacy Policy (Japanese)</a> (<a href="https://www.i-mobile.co.jp/optout.html" rel="noopener">opt-out</a>)</td></tr>
   <tr><td>Google LLC (Google Forms, when you send feedback from the Suggestion box)</td><td>The type you chose, the text you entered, device type and OS version, App version, receipt number, IP address</td><td>Receiving feedback and improving the App</td><td><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></td></tr>
   <tr><td>GitHub, Inc. (GitHub Pages, our public website)</td><td>IP address and general information that comes with a web request</td><td>Getting news, new version notices and replies to feedback</td><td><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub General Privacy Statement</a></td></tr>
+  <tr><td>Our server (a cloud service of Oracle Corporation in Osaka, Japan; when you use shared calendars)</td><td>Encrypted calendar names, member names and events; ID strings; roles; update times; IP address</td><td>Delivering shared calendar events to members' devices</td><td>Section 2 of this Policy<br><a href="https://www.oracle.com/legal/privacy/" rel="noopener">Oracle Privacy Policy</a></td></tr>
   <tr><td>RevenueCat, Inc.</td><td>Anonymous user ID, purchase history, device information</td><td>Checking paid plan status and restoring purchases</td><td><a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat Privacy Policy</a></td></tr>
   <tr><td>650 Industries, Inc. (Expo, EAS Update)</td><td>App version and update number, OS type, an identifier created in the App, IP address</td><td>Checking for and delivering App updates</td><td><a href="https://expo.dev/privacy" rel="noopener">Expo Privacy Policy</a></td></tr>
   <tr><td>Japan Meteorological Agency (when weather forecasts are on)</td><td>Code of the forecast area, code of the observation station for observed temperatures, map area shown in the rain radar, IP address</td><td>Showing weather forecasts and the rain radar</td><td><a href="https://www.jma.go.jp/jma/en/copyright.html" rel="noopener">About the JMA website</a></td></tr>
@@ -168,6 +178,8 @@ th { background:var(--soft); font-weight:600; }
 <ul>
   <li>Settings and photos stored on your device are deleted when you delete them in the App or delete (uninstall) the App from your device. Events in your device's calendars remain even if you delete the App.</li>
   <li>You can revoke access to your location, calendars, contacts, reminders and motion sensors at any time in your device's Settings app.</li>
+  <li>A shared calendar is deleted from our server right away when its creator taps "Delete this calendar" in the App. When a single event is deleted, its contents are also deleted right away. Shared calendars that nobody uses for 2 years are deleted automatically. Server backups kept in case of failure may retain the data for up to about 4 weeks.</li>
+  <li>Deleting the App from your device does not delete shared calendars from our server. Please delete or leave them first.</li>
   <li>How long information sent to the third parties listed in Sections 2 and 3 is kept depends on each provider's rules.</li>
 </ul>
 
@@ -175,7 +187,7 @@ th { background:var(--soft); font-weight:600; }
 <p>Except for the transmissions described in this Policy and where required by law, we do not provide your information to third parties. We never sell your information.</p>
 
 <h2>9. Your rights</h2>
-<p>Depending on the laws where you live, you may ask us to disclose, correct, delete or stop using the information we hold about you. The only information we hold about you is the feedback and inquiries described in Section 6. If you wish to make a request, please contact us at the address at the end of this Policy.</p>
+<p>Depending on the laws where you live, you may ask us to disclose, correct, delete or stop using the information we hold about you. The only information we hold about you is the feedback and inquiries described in Section 6 and the encrypted information of shared calendars. Because we cannot tell whose shared calendar information it is or read it, please edit or delete it from the App. If you wish to make a request, please contact us at the address at the end of this Policy.</p>
 <p>For information held by third-party services, please contact each provider listed in the table in Section 3.</p>
 <h3>Users in the European Economic Area (EEA) and the UK</h3>
 <p>We are the controller of the information handling described in this Policy. We handle information on the basis of providing the App (performance of a contract), improving the App and preventing fraud (legitimate interests), and your consent (for example, for ads tailored to you). You can withdraw your consent at any time as described in Section 4. In addition to the rights above, you may request data portability or object to the handling of your information, and you may lodge a complaint with the supervisory authority in your country.</p>
